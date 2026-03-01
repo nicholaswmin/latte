@@ -1,0 +1,13 @@
+{
+  "name": "@nicholaswmin/latte",
+  "version": "1.0.0",
+  "description": "Run mocha tests in headless Chrome",
+  "type": "module",
+  "exports": "./index.js",
+  "files": ["index.js"],
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test \"**/*.test.js\"" },
+  "keywords": ["mocha", "chrome", "headless", "test-runner"],
+  "author": "Nicholas Kyriakides",
+  "license": "MIT"
+}
